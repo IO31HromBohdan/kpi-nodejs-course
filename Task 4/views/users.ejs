@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= pageTitle %></title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Add User</a> | 
+            <a href="/users">Users</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Registered Users</h1>
+        
+        <% if (usersList.length > 0) { %>
+            <ul>
+                <% for (let user of usersList) { %>
+                    <li><%= user.name %></li>
+                <% } %>
+            </ul>
+        <% } else { %>
+            <p>No users found! Please add some.</p>
+        <% } %>
+        
+    </main>
+</body>
+</html>
